@@ -1,3 +1,5 @@
+### <div align="center"> ![placements](https://github.com/cosalt/daily-tracker/blob/main/images/firms.gif) </div>
+
 <h1 align="center">daily tracker</h1>
 
 <p align="center">
