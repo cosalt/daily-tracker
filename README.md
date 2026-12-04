@@ -1,4 +1,7 @@
-### <div align="center"> ![placements](https://github.com/cosalt/daily-tracker/blob/main/images/firms.gif) </div>
+<div align="center">
+  <img src="https://raw.githubusercontent.com/cosalt/daily-tracker/main/images/firms.gif" alt="Placements">
+</div>
+
 
 <h1 align="center">daily tracker</h1>
 
